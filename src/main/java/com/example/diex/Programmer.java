@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class Programmer {
     @Autowired
-    Computer comp;
+    Computer comp ;
 
     void getProgrammer(){
         comp.start();
